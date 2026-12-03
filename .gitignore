@@ -1,4 +1,4 @@
-pocketbase/
+pocketbase
 pb_data/
 
 .env
